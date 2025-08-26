@@ -24,15 +24,15 @@
 
 ### ✅ ¿Qué salió bien?
 
-
+-
 
 ### 🚀 ¿Qué podemos mejorar?
 
-
+-
 
 ### 🧠 Acciones para el próximo sprint:
 
-
+-
 
 
 ## 📅 Sprint: `Sprint N°1`
@@ -66,11 +66,13 @@
 
 ### ✅ ¿Qué salió bien?
 
+-
 
 ### 🚀 ¿Qué podemos mejorar?
 
+-
 
 ### 🧠 Acciones para el próximo sprint:
 
-
-- 
+-
+ 
