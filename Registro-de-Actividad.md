@@ -31,8 +31,8 @@ xx/08/2025 | Daily 2 | Todo el Equipo |
 - **Notas**: 
 * Creación del repositorio de FullStack. 
 * Creación de ramas individuales.
-* Creación de Estructuras de Carpetas
-* Readme 
+* Creación de Estructuras de Carpetas.
+* Creación de archivo Readme.
 * Definir secciones y repartir actividades.
 
 
