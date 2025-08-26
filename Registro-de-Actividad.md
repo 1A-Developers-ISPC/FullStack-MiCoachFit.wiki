@@ -17,8 +17,8 @@
 
 Fecha | Actividad | Integrante/s |
 -- | -- | -- |
-xx/08/2025 | Sprint Plannig - Sprint 0 | Todo el Equipo |
-xx/08/2025 | Daily 2 | Todo el Equipo |
+24/08/2025 | Sprint Plannig - Sprint 0 | Todo el Equipo |
+26/08/2025 | Daily 2 - Entrega de Proyecto | Todo el Equipo |
 
 
 # 🗂️ Minutas de Dailys
@@ -35,5 +35,10 @@ xx/08/2025 | Daily 2 | Todo el Equipo |
 * Creación de archivo Readme.
 * Definir secciones y repartir actividades.
 
-
 ---
+
+## 🟢 Daily #2 - día Martes 26 de Agosto de 2025
+- **Asistentes**: Carlos Balbastro, Darío Bosque, Eric Heredia, Kiara Fernandez, Maximino Moyano, Tiago Nievas.  
+- **Impedimentos**: Ninguno
+- **Notas**:
+* Se entrega proyecto conforme a lo solicitado.
