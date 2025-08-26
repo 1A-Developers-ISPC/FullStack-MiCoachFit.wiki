@@ -10,7 +10,7 @@
 ### 👥 Participantes:
 - **Scrum Master:** `Carlos Balbastro`
 - **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
-- **Demostración**: Creación de carpetas, el esqueleto de la maquetación en HTML/CSS, y los primeros diagramas de documentación (Diagrama de Clases, DER).
+- **Demostración**: Creación de carpetas, esqueleto de la maquetación en HTML/CSS, y los primeros diagramas de documentación (Diagrama de Clases, DER).
 
 ## 🔄 Sprint Retrospective
 
