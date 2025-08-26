@@ -29,11 +29,11 @@ xx/08/2025 | Daily 2 | Todo el Equipo |
 - **Asistentes**: Carlos Balbastro, Darío Bosque, Eric Heredia, Kiara Fernandez, Maximino Moyano, Tiago Nievas.  
 - **Impedimentos**: Ninguno
 - **Notas**: 
--Creación del repositorio de FullStack. 
--Creación de ramas individuales.
--Creación de Estructuras de Carpetas
--Readme 
--Definir secciones y repartir actividades.
+* Creación del repositorio de FullStack. 
+* Creación de ramas individuales.
+* Creación de Estructuras de Carpetas
+* Readme 
+* Definir secciones y repartir actividades.
 
 
 ---
