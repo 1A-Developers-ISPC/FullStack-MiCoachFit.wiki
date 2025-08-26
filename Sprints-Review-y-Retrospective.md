@@ -16,7 +16,7 @@
 
 - Para visualizar el documento visita [aquí]()
 
-## 📆 Fecha: `xx/08/2025`
+## 📆 Fecha: `25/08/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Carlos Balbastro`
@@ -24,15 +24,33 @@
 
 ### ✅ ¿Qué salió bien?
 
--
+- **Documentación**:
+- Maquetas en HTML, CSS, BOOTSTRAP, JS
+- Repositorio para FullStack
+- Ramas individuales
+- **Estructura de Carpetas**:
+- Carpeta Frontend
+- Carpeta Backend
+- styles.css
+- img (para el front)
+- script.js
+- index.html
+- Diagrama de Clases
+- DER
+- Readme
+
 
 ### 🚀 ¿Qué podemos mejorar?
 
--
+- Repasar/Mejorar si es necesario las DER.
+- Optimizar tiempos individuales para mejorar lo colectivo.
+- Trasladar el wireframe a mano alzada a Figma.
+- Continuar pruebas de Consola (Escritorio).
 
 ### 🧠 Acciones para el próximo sprint:
 
 -
+
 
 
 ## 📅 Sprint: `Sprint N°1`
