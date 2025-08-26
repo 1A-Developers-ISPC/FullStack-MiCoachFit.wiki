@@ -1,4 +1,4 @@
-- Para visualizar el tablero del Kanban visita [aquí]() 
+- Para visualizar el tablero del Kanban visita [aquí](https://github.com/orgs/1A-Developers-ISPC/projects/4) 
 
 ## 👥 Miembros del Equipo
 
