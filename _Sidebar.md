@@ -2,7 +2,7 @@
 
 ## [🏠 Home](https://github.com/1A-Developers-ISPC/FullStack-MiCoahFit/wiki)  
 
-## [📄 Documento IEEE 830](https://github.com/1A-Developers-ISPC/FullStack-MiCoahFit/wiki/Documento-IEE830)  
+## [📄 Documento IEEE 830](https://github.com/1A-Developers-ISPC/FullStack-MiCoachFit/wiki/Documento-IEE830)  
 
 ## [🌊 Workflow](https://github.com/1A-Developers-ISPC/FullStack-MiCoahFit/wiki/Workflow)  
 * [🌳 Branching](https://github.com/1A-Developers-ISPC/FullStack-MiCoahFit/wiki/Branching) 
