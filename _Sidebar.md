@@ -4,7 +4,7 @@
 
 ## [📄 Documento IEEE 830](https://github.com/1A-Developers-ISPC/FullStack-MiCoachFit/wiki/Documento-IEE830)  
 
-## [🌊 Workflow](https://github.com/1A-Developers-ISPC/FullStack-MiCoahFit/wiki/Workflow)  
+## [🌊 Workflow](https://github.com/1A-Developers-ISPC/FullStack-MiCoachFit/wiki/Workflow)  
 * [🌳 Branching](https://github.com/1A-Developers-ISPC/FullStack-MiCoahFit/wiki/Branching) 
 
 ## [📈 Modelado y Diseño del Software ](https://github.com/1A-Developers-ISPC/FullStack-MiCoachFit/wiki/Modelado-y-Dise%C3%B1o-de-la-App)  
