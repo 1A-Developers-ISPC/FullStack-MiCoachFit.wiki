@@ -16,7 +16,7 @@ Especificación completa de requisitos de desarrollo del proyecto MiCoachFit-v2.
 - [🌊 Workflow]()  
 Guía de Workflow de MiCoahFit-v2: De la Idea a la Implementación.
 
-- [📈 Diseño del Software ]()  
+- [📈 Modelado y Diseño de la App ]()  
 Guía de Diagramas para MiCoachFit-v2: Un Lenguaje Visual para la Arquitectura de la App.
 
 - [🤹🏻Scrum: Ceremonias y Artefactos]()  
