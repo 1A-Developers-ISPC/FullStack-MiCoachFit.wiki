@@ -5,12 +5,12 @@
 ---
 
 ## ✅ Sprint Review
-## 📆 Fecha: `xx/08/2025`
+## 📆 Fecha: `24/08/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Carlos Balbastro`
 - **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
-
+- **Demostración**: Creación de carpetas, el esqueleto de la maquetación en HTML/CSS, y los primeros diagramas de documentación (Diagrama de Clases, DER).
 
 ## 🔄 Sprint Retrospective
 
