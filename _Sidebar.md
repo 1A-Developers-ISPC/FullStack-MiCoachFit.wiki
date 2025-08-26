@@ -1,6 +1,6 @@
 # Secciones
 
-## [🏠 Home](https://github.com/1A-Developers-ISPC/FullStack-MiCoahFit/wiki)  
+## [🏠 Home](https://github.com/1A-Developers-ISPC/FullStack-MiCoachFit/wiki)  
 
 ## [📄 Documento IEEE 830](https://github.com/1A-Developers-ISPC/FullStack-MiCoachFit/wiki/Documento-IEE830)  
 
