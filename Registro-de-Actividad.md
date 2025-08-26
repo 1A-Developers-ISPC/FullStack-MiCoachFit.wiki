@@ -42,3 +42,5 @@ Fecha | Actividad | Integrante/s |
 - **Impedimentos**: Ninguno
 - **Notas**:
 * Se entrega proyecto conforme a lo solicitado.
+
+---
