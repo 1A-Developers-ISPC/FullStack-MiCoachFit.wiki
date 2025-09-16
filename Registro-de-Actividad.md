@@ -19,6 +19,9 @@ Fecha | Actividad | Integrante/s |
 -- | -- | -- |
 24/08/2025 | Sprint Plannig - Sprint 0 | Todo el Equipo |
 26/08/2025 | Daily 2 - Entrega de Proyecto | Todo el Equipo |
+27/08/2025 | Sprint Plannig - Sprint 1 | Todo el Equipo |
+1/09/2025 | Daily 2 - Dirección del proyecto | Todo el Equipo |
+15/09/2025 | Daily 2 - Análisis general | Todo el Equipo |
 
 
 # 🗂️ Minutas de Dailys
@@ -56,7 +59,7 @@ Fecha | Actividad | Integrante/s |
 * Recopilar librería de imágenes para ilustrar el sitio
 * Documentar
 
-* Tarea
+# Tarea
 
 * Crear Navegación, logo y footer(todos para que veamos juntos las distintas interfaces)
 * Portada (Eric + imagen del logo en 4x4 para el favicon)
