@@ -19,7 +19,7 @@ Esta guía te proporcionará una visión general de los tipos de diagramas que e
 - [📈 Diagrama de Clases ](https://github.com/1A-Developers-ISPC/FullStack-MiCoachFit/blob/feature/carlos-balbastro/Backend/img-documentacion/Diagrama-de-Clases-MiCoachFit.png?raw=true)  
 Diagrama de Clases para la aplicación MiCoachFit-v2.
 
-- [📈 Diagrama de Entidad-Relación ](https://github.com/1A-Developers-ISPC/FullStack-MiCoachFit/blob/develop/back/diagramas/DER-BDD-MiCoachFit.png)  
+- [📈 Diagrama de Entidad-Relación ](back/diagramas/DER-BDD-MiCoachFit.png)  
 Diagrama DER para la aplicación MiCoachFit-v2.
 
 El objetivo de esta sección es que los diagramas sirvan como una referencia viva y actualizada que facilite el diseño, la implementación y el mantenimiento de nuestro App Web.
