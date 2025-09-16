@@ -44,3 +44,48 @@ Fecha | Actividad | Integrante/s |
 * Se entrega proyecto conforme a lo solicitado.
 
 ---
+
+## 🏃 Sprint Planing - Sprint 1
+
+## 🟢 Daily #1 - día Miercoles 27 de Agosto de 2025
+- **Asistentes**: Carlos Balbastro, Darío Bosque, Eric Heredia, Kiara Fernandez, Maximino Moyano, Tiago Nievas.  
+- **Impedimentos**: Ninguno
+- **Notas**: 
+* División de tareas para completar por cada miembro.
+* Consideración para futuros Sprint sacarnos fotos bien iluminadas para la sección sobre nos de la startup 1A Developers
+* Recopilar librería de imágenes para ilustrar el sitio
+* Documentar
+
+* Tarea
+
+* Crear Navegación, logo y footer(todos para que veamos juntos las distintas interfaces)
+* Portada (Eric + imagen del logo en 4x4 para el favicon)
+* Sección Sobre Nos (Darío)
+* Sección Servicios (Kiara)
+* Sección Reseñas (Tiago)
+* Sección Por que nosotros (Maximino)
+* Sección Contacto (todos porque hay que descargar un plugin)
+* Sección Visión | Misión (todavía no definimos)
+
+---
+
+## 🟢 Daily #2 - día Martes 1 de Septiembre de 2025
+- **Asistentes**: Carlos Balbastro, Darío Bosque, Eric Heredia, Kiara Fernandez, Maximino Moyano, Tiago Nievas.  
+- **Impedimentos**: Ninguno
+- **Notas**:
+* Debate sobre tareas para direccionar del proyecto.
+* Continuar Pruebas por Consola.
+* Mejorar las entidades.
+* Crear wireframe.
+* Diseño Figma.
+* Hacer Maqueta en HTML CSS BOOSTRAP y JS.
+
+---
+
+## 🟢 Daily #3 - día Martes 15 de Septiembre de 2025
+- **Asistentes**: Carlos Balbastro, Darío Bosque, Eric Heredia, Kiara Fernandez, Maximino Moyano, Tiago Nievas.  
+- **Impedimentos**: Ninguno
+- **Notas**:
+* Análisis general de tareas realizadas.
+* Resolución de conflictos en frontend y backend.
+
