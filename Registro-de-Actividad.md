@@ -21,7 +21,8 @@ Fecha | Actividad | Integrante/s |
 26/08/2025 | Daily 2 - Entrega de Proyecto | Todo el Equipo |
 27/08/2025 | Sprint Plannig - Sprint 1 | Todo el Equipo |
 1/09/2025 | Daily 2 - Dirección del proyecto | Todo el Equipo |
-15/09/2025 | Daily 2 - Análisis general | Todo el Equipo |
+15/09/2025 | Daily 3 - Análisis general | Todo el Equipo |
+16/09/2025 | Daily 4 - Entrega de Proyecto | Todo el Equipo |
 
 
 # 🗂️ Minutas de Dailys
@@ -59,7 +60,7 @@ Fecha | Actividad | Integrante/s |
 * Recopilar librería de imágenes para ilustrar el sitio
 * Documentar
 
-# Tarea
+# Asignación de Tareas
 
 * Crear Navegación, logo y footer(todos para que veamos juntos las distintas interfaces)
 * Portada (Eric + imagen del logo en 4x4 para el favicon)
@@ -91,4 +92,14 @@ Fecha | Actividad | Integrante/s |
 - **Notas**:
 * Análisis general de tareas realizadas.
 * Resolución de conflictos en frontend y backend.
+
+---
+
+## 🟢 Daily #4 - día Martes 16 de Septiembre de 2025
+- **Asistentes**: Carlos Balbastro, Darío Bosque, Eric Heredia, Kiara Fernandez, Maximino Moyano, Tiago Nievas.  
+- **Impedimentos**: Ninguno
+- **Notas**:
+* Se entrega proyecto conforme a lo solicitado.
+
+---
 
