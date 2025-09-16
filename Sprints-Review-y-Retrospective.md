@@ -24,32 +24,23 @@
 
 ### ✅ ¿Qué salió bien?
 
-- **Documentación**:
-- Maquetas en HTML, CSS, BOOTSTRAP, JS
-- Repositorio para FullStack
-- Ramas individuales
-- **Estructura de Carpetas**:
-- Carpeta Frontend
-- Carpeta Backend
-- styles.css
-- img (para el front)
-- script.js
-- index.html
-- Diagrama de Clases
-- DER
-- Readme
+- Se logró la participación de todo el equipo, establecimos un día y un horario para realizar el meeting.
+- Se incrementó el producto 
+- El proceso de integración de cada unas de las páginas no presento conflictos.
+- Los pequeños inconvenientes se iban comunicando a tiempo lo que permitió abordarlos y resolverlos.
 
 
 ### 🚀 ¿Qué podemos mejorar?
 
-- Repasar/Mejorar si es necesario las DER.
+- Repasar conceptos vinculados al DER para optimizar el diseño.
 - Optimizar tiempos individuales para mejorar lo colectivo.
-- Trasladar el wireframe a mano alzada a Figma.
-- Continuar pruebas de Consola (Escritorio).
+- Podemos mejorar el uso de las herramientas de Kanban.
+
 
 ### 🧠 Acciones para el próximo sprint:
 
--
+- Optimizar la estructura de carpetas del proyecto para logar mejor legibilidad.
+
 
 
 
@@ -58,25 +49,20 @@
 ---
 
 ## ✅ Sprint Review
-## 📆 Fecha: `xx/xx/2025`
+## 📆 Fecha: `15/09/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Carlos Balbastro`
 - **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
 
 
-### ✅ Historias completadas:
-
-| ID   | Historia de Usuario | Prioridad | Estado    |
-|------|---------------------|-----------|-----------|
-|#USxx |                     |           |           |
 
 
 ## 🔄 Sprint Retrospective
 
 - Para visualizar el documento visita [aquí]()
 
-## 📆 Fecha: `00/00/2025`
+## 📆 Fecha: `16/09/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Carlos Balbastro`
@@ -84,13 +70,33 @@
 
 ### ✅ ¿Qué salió bien?
 
--
+- La comunicación fue fluida y constante.
+
+- Logramos completar todas las tareas del backlog para este sprint.
+
+- El trabajo del backend para la creación de usuarios se integró sin problemas.
+
+- El equipo se mostró proactivo para ayudarse mutuamente a superar obstáculos técnicos.
 
 ### 🚀 ¿Qué podemos mejorar?
 
--
+- Las tareas de diseño de interfaz tomaron más tiempo de lo esperado.
+
+- No hicimos suficientes pruebas unitarias en las tareas de frontend, lo que podría generar errores en el futuro.
+
+- Algunos de los criterios de aceptación no estaban claros, lo que generó un poco de confusión al inicio del sprint.
+
+
 
 ### 🧠 Acciones para el próximo sprint:
 
--
+- Darle funcionalidad a la opción de Inicio de sesión.
+
+- Revisar Diseño en General del Sitio.
+
+- Definir los criterios de aceptación de forma más detallada y precisa en el Product Backlog antes de iniciar el sprint.
+
+- Incluir en cada tarea de desarrollo un tiempo estimado para la creación de pruebas unitarias.
+
+- Dividir las tareas más grandes en subtareas más pequeñas para una mejor gestión y seguimiento del progreso.
  
