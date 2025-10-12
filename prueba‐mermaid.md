@@ -49,7 +49,7 @@ flowchart LR
     Admin --> UC12
     Admin --> UC13
 
-    %% Relaciones tipo include (solo a modo visual)
+    %% Relaciones tipo include (solo visual)
     UC4 -.-> UC2
     UC6 -.-> UC2
     UC7 -.-> UC2
