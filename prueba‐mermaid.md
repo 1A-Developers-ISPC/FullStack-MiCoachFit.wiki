@@ -1,61 +1,61 @@
----
-title: Diagrama de Casos de Uso - MiCoachFit-v2
----
-left to right direction
-actor "Cliente" as cliente
-actor "Admin" as admin
+flowchart LR
+    %% Dirección: Left to Right
+    %% Actores
+    Cliente([👤 Cliente])
+    Admin([👨‍💼 Admin])
 
-rectangle "Sistema MiCoachFit-v2" {
-    package "Gestión de Usuarios" {
-        usecase "Registrarse" as UC1
-        usecase "Iniciar Sesión" as UC2
-        usecase "Cerrar Sesión" as UC3
-        usecase "Gestionar Perfil" as UC4
-    }
+    %% Paquete: Gestión de Usuarios
+    subgraph GestionUsuarios ["Gestión de Usuarios"]
+        UC1([Registrarse])
+        UC2([Iniciar Sesión])
+        UC3([Cerrar Sesión])
+        UC4([Gestionar Perfil])
+    end
 
-    package "Gestión de Reservas (Cliente)" {
-        usecase "Ver Clases Disponibles" as UC5
-        usecase "Reservar Turno" as UC6
-        usecase "Cancelar Reserva" as UC7
-        usecase "Ver Mis Reservas" as UC8
-    }
+    %% Paquete: Gestión de Reservas (Cliente)
+    subgraph GestionReservas ["Gestión de Reservas (Cliente)"]
+        UC5([Ver Clases Disponibles])
+        UC6([Reservar Turno])
+        UC7([Cancelar Reserva])
+        UC8([Ver Mis Reservas])
+    end
 
-    package "Gestión de Clases (Admin)" {
-        usecase "Crear Clase" as UC9
-        usecase "Modificar Clase" as UC10
-        usecase "Eliminar Clase" as UC11
-        usecase "Ver Horario de Clases" as UC12
-        usecase "Gestionar Asistentes" as UC13
-    }
-}
+    %% Paquete: Gestión de Clases (Admin)
+    subgraph GestionClases ["Gestión de Clases (Admin)"]
+        UC9([Crear Clase])
+        UC10([Modificar Clase])
+        UC11([Eliminar Clase])
+        UC12([Ver Horario de Clases])
+        UC13([Gestionar Asistentes])
+    end
 
-' Conexiones de Actores
-cliente -- UC1
-cliente -- UC2
-cliente -- UC3
-cliente -- UC4
-cliente -- UC5
-cliente -- UC6
-cliente -- UC7
-cliente -- UC8
+    %% Conexiones de Actores
+    Cliente --> UC1
+    Cliente --> UC2
+    Cliente --> UC3
+    Cliente --> UC4
+    Cliente --> UC5
+    Cliente --> UC6
+    Cliente --> UC7
+    Cliente --> UC8
 
-admin -- UC1
-admin -- UC2
-admin -- UC3
-admin -- UC4
-admin -- UC9
-admin -- UC10
-admin -- UC11
-admin -- UC12
-admin -- UC13
+    Admin --> UC1
+    Admin --> UC2
+    Admin --> UC3
+    Admin --> UC4
+    Admin --> UC9
+    Admin --> UC10
+    Admin --> UC11
+    Admin --> UC12
+    Admin --> UC13
 
-' Relaciones <<include>> (una acción requiere otra)
-UC4 -- (UC2) : <<include>>
-UC6 -- (UC2) : <<include>>
-UC7 -- (UC2) : <<include>>
-UC8 -- (UC2) : <<include>>
-UC9 -- (UC2) : <<include>>
-UC10 -- (UC2) : <<include>>
-UC11 -- (UC2) : <<include>>
-UC12 -- (UC2) : <<include>>
-UC13 -- (UC2) : <<include>>
+    %% Relaciones tipo include (solo a modo visual)
+    UC4 -.-> UC2
+    UC6 -.-> UC2
+    UC7 -.-> UC2
+    UC8 -.-> UC2
+    UC9 -.-> UC2
+    UC10 -.-> UC2
+    UC11 -.-> UC2
+    UC12 -.-> UC2
+    UC13 -.-> UC2
