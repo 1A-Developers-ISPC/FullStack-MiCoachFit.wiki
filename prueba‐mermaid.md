@@ -4,12 +4,6 @@ El siguiente diagrama representa los principales **casos de uso** del sistema **
 
 ```mermaid
 flowchart LR
-    %% ======== Dirección general ========
-    %% LR = Left to Right (izquierda a derecha)
-    %% TB = Top to Bottom (arriba a abajo)
-    %% Cambia "LR" por "TB" si querés verlo en vertical
-    flowchart LR
-
     %% ======== Definición de actores ========
     Cliente(["👤 **Cliente**"])
     Admin(["👨‍💼 **Admin**"])
@@ -43,7 +37,6 @@ flowchart LR
     end
 
     %% ======== Conexiones de Actores ========
-    %% Cliente
     Cliente --> UC1
     Cliente --> UC2
     Cliente --> UC3
@@ -53,7 +46,6 @@ flowchart LR
     Cliente --> UC7
     Cliente --> UC8
 
-    %% Admin
     Admin --> UC1
     Admin --> UC2
     Admin --> UC3
@@ -64,7 +56,7 @@ flowchart LR
     Admin --> UC12
     Admin --> UC13
 
-    %% ======== Relaciones tipo include (representadas con líneas punteadas) ========
+    %% ======== Relaciones tipo include ========
     UC4 -.->|<<include>>| UC2
     UC6 -.->|<<include>>| UC2
     UC7 -.->|<<include>>| UC2
@@ -74,3 +66,4 @@ flowchart LR
     UC11 -.->|<<include>>| UC2
     UC12 -.->|<<include>>| UC2
     UC13 -.->|<<include>>| UC2
+
