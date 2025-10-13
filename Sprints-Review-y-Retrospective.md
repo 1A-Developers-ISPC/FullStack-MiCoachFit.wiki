@@ -95,7 +95,7 @@
 --- 
 
 ## ✅ Sprint Review
-## 📆 Fecha: 12/10/2025
+## 📆 Fecha: `12/10/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Carlos Balbastro`
