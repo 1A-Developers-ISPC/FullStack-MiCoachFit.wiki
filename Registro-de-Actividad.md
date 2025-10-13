@@ -20,9 +20,13 @@ Fecha | Actividad | Integrante/s |
 24/08/2025 | Sprint Plannig - Sprint 0 | Todo el Equipo |
 26/08/2025 | Daily 2 - Entrega de Proyecto | Todo el Equipo |
 27/08/2025 | Sprint Plannig - Sprint 1 | Todo el Equipo |
-1/09/2025 | Daily 2 - Dirección del proyecto | Todo el Equipo |
+1/09/2025  | Daily 2 - Dirección del proyecto | Todo el Equipo |
 15/09/2025 | Daily 3 - Análisis general | Todo el Equipo |
 16/09/2025 | Daily 4 - Entrega de Proyecto | Todo el Equipo |
+22/09/2025 | Sprint Planning - Sprint 2	| Todo el Equipo
+29/09/2025 | Daily 1 - Dirección del proyecto | Todo el Equipo
+06/10/2025 | Daily 2 - Análisis general | Todo el Equipo
+13/10/2025 | Daily 3 - Entrega de Proyecto | Todo el Equipo
 
 
 # 🗂️ Minutas de Dailys
