@@ -103,3 +103,59 @@ Fecha | Actividad | Integrante/s |
 
 ---
 
+## 🏃 Sprint Planing - Sprint 2
+
+## 🟢 Daily #1 - día Lunes 22 de Septiembre de 2025
+- **Asistentes**: Carlos Balbastro, Darío Bosque, Eric Heredia, Kiara Fernandez, Maximino Moyano, Tiago Nievas.  
+- **Impedimentos**: Ninguno
+- **Notas**: 
+* Implementar todas las funcionalidades técnicas restantes del Frontend (validaciones y despliegue)
+* Completar el Backend (Base de Datos, CRUD de Producto/Servicio y documentación UML final).
+
+---
+
+## 🟢 Daily #2 - Día Lunes 29 de Septiembre de 2025
+- **Asistentes**: Carlos Balbastro, Darío Bosque, Eric Heredia, Kiara Fernandez, Maximino Moyano, Tiago Nievas.
+- **Impedimentos**: Ninguno
+- **Notas**:
+
+* Completada la estructura de las páginas. 
+* Se comenzó con el formulario de Registro. 
+* Se Maquetó el formulario de Login con la validación HTML. 
+* Se Iniciará la lógica JavaScript de hardcoding de credenciales.
+* Empezando el CRUD (Crear/Leer/Actualizar) para la entidad Producto/Servicio.
+* Se Trabaja en la actualización del Diagrama de Clases y el Modelo Relacional.
+* Se Ha pasado las páginas estáticas por el validador W3C; solo quedan detalles menores de accesibilidad.
+
+---
+
+## 🟢 Daily #3 - Día Lunes 3 de Octubre de 2025
+- **Asistentes**: Carlos Balbastro, Darío Bosque, Eric Heredia, Kiara Fernandez, Maximino Moyano, Tiago Nievas.
+- **Impedimentos**: Ninguno
+- **Notas**:
+
+* Lógica de validación de contraseñas resuelta.
+* El formulario de Registro navega correctamente a Login.
+* Login completado (Validación HTML + JS Hardcodeado)
+* Funcionando la navegación a la landing page. 
+* Comienza la aplicación de Web Semántica y Favicon.
+* El CRUD está casi listo. 
+* Formulario de Contacto terminado, incluyendo validaciones y envío a través del servicio SMTP.
+* Documentación de Diagrama de Clases, Modelo Relacional y DER ACTUALIZADOS finalizada.
+* Se Completó las validaciones W3C para todo el Frontend. Inicia la evaluación de Lighthouse en las páginas principales.
+
+---
+
+## 🟢 Daily #4 - Día Lunes 13 de Octubre de 2025
+- **Asistentes**: Carlos Balbastro, Darío Bosque, Eric Heredia, Kiara Fernandez, Maximino Moyano, Tiago Nievas.
+- **Impedimentos**: Ninguno
+- **Notas**:
+
+* Repaso final de la estructura y estética del sitio.
+* Confirmada la Web Semántica y el Favicon. Se revisa las validaciones de los formularios.
+* CRUD, listados y la consulta JOIN por consola finalizados. Backend completado.
+* Despliegue en Producción (GitHub Pages) completado y funcional. Realiza las últimas optimizaciones de Lighthouse.
+* Auditoría final de Lighthouse (rendimiento y accesibilidad). 
+* Revisa los commits y tareas asignadas, confirmando la colaboración de todos los integrantes.
+* Integración y verificación de la documentación final (UML, D. Clases, DER, Script DB).
+* Se entrega proyecto conforme a lo solicitado.
