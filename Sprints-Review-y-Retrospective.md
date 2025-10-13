@@ -96,9 +96,9 @@
 
 
 ## 🔄 Sprint Retrospective
-Para visualizar el documento visita [aquí](https://mermaid.live/) ().
+- Para visualizar el documento visita [aquí](https://mermaid.live/).
 
-📆 Fecha: 25/08/2025
+## 📆 Fecha: `13/10/2025`
 👥 Participantes:
 - **Scrum Master:** `Carlos Balbastro`
 
