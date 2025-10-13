@@ -103,7 +103,7 @@
 - **Stakeholders:** (Asumir presencia de los entrenadores/dueños del negocio)
 
 ## 🔄 Sprint Retrospective
-- Para visualizar el documento visita [aquí](https://mermaid.live/).
+- Para visualizar el documento visita [aquí](https://docs.google.com/document/d/14uZ8kQNoaiDQ44fRKRP0FLLaLeaycaQb/edit).
 
 ## 📆 Fecha: `13/10/2025`
 👥 Participantes:
