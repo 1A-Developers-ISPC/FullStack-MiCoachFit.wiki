@@ -94,6 +94,13 @@
 
 --- 
 
+## ✅ Sprint Review
+## 📆 Fecha: 12/10/2025
+
+### 👥 Participantes:
+- **Scrum Master:** `Carlos Balbastro`
+- **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
+- **Stakeholders:** (Asumir presencia de los entrenadores/dueños del negocio)
 
 ## 🔄 Sprint Retrospective
 - Para visualizar el documento visita [aquí](https://mermaid.live/).
