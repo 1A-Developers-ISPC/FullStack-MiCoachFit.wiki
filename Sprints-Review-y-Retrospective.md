@@ -14,7 +14,7 @@
 
 ## 🔄 Sprint Retrospective
 
-- Para visualizar el documento visita [aquí]()
+- Para visualizar el documento visita [aquí](https://docs.google.com/document/d/1KVCS9UMe0KI9o6M8wOyuJEKZYVL4CYMs/edit)
 
 ## 📆 Fecha: `25/08/2025`
 
@@ -53,7 +53,7 @@
 
 ## 🔄 Sprint Retrospective
 
-- Para visualizar el documento visita [aquí]()
+- Para visualizar el documento visita [aquí](https://docs.google.com/document/d/1qz4eL5kzpF5FFBZgCfmyzKuyWdo6bLdm/edit)
 
 ## 📆 Fecha: `16/09/2025`
 
@@ -103,7 +103,7 @@
 - **Stakeholders:** (Asumir presencia de los entrenadores/dueños del negocio)
 
 ## 🔄 Sprint Retrospective
-- Para visualizar el documento visita [aquí](https://docs.google.com/document/d/14uZ8kQNoaiDQ44fRKRP0FLLaLeaycaQb/edit).
+- Para visualizar el documento visita [aquí](https://docs.google.com/document/d/1yFfT3q8Ork84kiWwH25_MT4T32jGdsOO/edit).
 
 ## 📆 Fecha: `13/10/2025`
 👥 Participantes:
