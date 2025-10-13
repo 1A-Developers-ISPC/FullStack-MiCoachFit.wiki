@@ -24,9 +24,9 @@ Fecha | Actividad | Integrante/s |
 15/09/2025 | Daily 3 - Análisis general | Todo el Equipo |
 16/09/2025 | Daily 4 - Entrega de Proyecto | Todo el Equipo |
 22/09/2025 | Sprint Planning - Sprint 2	| Todo el Equipo
-29/09/2025 | Daily 1 - Dirección del proyecto | Todo el Equipo
-06/10/2025 | Daily 2 - Análisis general | Todo el Equipo
-13/10/2025 | Daily 3 - Entrega de Proyecto | Todo el Equipo
+29/09/2025 | Daily 2 - Dirección del proyecto | Todo el Equipo
+06/10/2025 | Daily 3 - Análisis general | Todo el Equipo
+13/10/2025 | Daily 4 - Entrega de Proyecto | Todo el Equipo
 
 
 # 🗂️ Minutas de Dailys
