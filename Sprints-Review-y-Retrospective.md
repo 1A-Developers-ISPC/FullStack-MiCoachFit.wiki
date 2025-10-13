@@ -41,11 +41,6 @@
 
 - Optimizar la estructura de carpetas del proyecto para logar mejor legibilidad.
 
-
-
-
-## 📅 Sprint: `Sprint N°1`
-
 ---
 
 ## ✅ Sprint Review
@@ -54,8 +49,6 @@
 ### 👥 Participantes:
 - **Scrum Master:** `Carlos Balbastro`
 - **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
-
-
 
 
 ## 🔄 Sprint Retrospective
@@ -87,7 +80,6 @@
 - Algunos de los criterios de aceptación no estaban claros, lo que generó un poco de confusión al inicio del sprint.
 
 
-
 ### 🧠 Acciones para el próximo sprint:
 
 - Darle funcionalidad a la opción de Inicio de sesión.
@@ -100,10 +92,10 @@
 
 - Dividir las tareas más grandes en subtareas más pequeñas para una mejor gestión y seguimiento del progreso.
 
+--- 
 
 
-
-🔄 Sprint Retrospective
+## 🔄 Sprint Retrospective
 Para visualizar el documento visita [aquí](https://mermaid.live/) ().
 
 📆 Fecha: 25/08/2025
@@ -134,4 +126,5 @@ Para visualizar el documento visita [aquí](https://mermaid.live/) ().
 - Sesión de Refuerzo de Diseño de Datos: El equipo de Backend/Arquitectura revisará los fundamentos de normalización y diseño del DER antes de iniciar la implementación del script de la base de datos.
 
 - Definir Tiempos Fijos para Pruebas (QA): Manejar los entregables parciales con antelación para optimizar la validación de la W3C y Lighthouse desde etapas tempranas.
- 
+
+---  
