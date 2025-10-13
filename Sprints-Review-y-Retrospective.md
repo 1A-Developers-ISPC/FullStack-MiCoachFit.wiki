@@ -99,4 +99,39 @@
 - Incluir en cada tarea de desarrollo un tiempo estimado para la creación de pruebas unitarias.
 
 - Dividir las tareas más grandes en subtareas más pequeñas para una mejor gestión y seguimiento del progreso.
+
+
+
+
+🔄 Sprint Retrospective
+Para visualizar el documento visita [aquí](https://mermaid.live/) ().
+
+📆 Fecha: 25/08/2025
+👥 Participantes:
+- **Scrum Master:** `Carlos Balbastro`
+
+- **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
+
+### ✅ ¿Qué salió bien?
+- Se logró la participación de todo el equipo, establecimos un día y un horario para realizar el meeting.
+
+- Se incrementó el producto (Se completaron las tareas de estructuración, maquetación y diseño base del Frontend, así como la definición de la arquitectura de datos).
+
+- El proceso de integración de cada unas de las páginas no presento conflictos.
+
+- Los pequeños inconvenientes se iban comunicando a tiempo lo que permitió abordarlos y resolverlos. (La comunicación proactiva evitó retrasos mayores).
+
+### 🚀 ¿Qué podemos mejorar?
+- Repasar conceptos vinculados al DER (Diagrama Entidad-Relación) para optimizar el diseño de la base de datos y prevenir deuda técnica en el Backend.
+
+- Optimizar tiempos individuales para mejorar lo colectivo. (Identificar cuellos de botella y asignar tareas más granulares).
+
+- Podemos mejorar el uso de las herramientas de Kanban (Asegurar que las tarjetas reflejen el estado actual con precisión y que las estimaciones sean más ajustadas).
+
+### 🧠 Acciones para el próximo sprint:
+- Optimizar la estructura de carpetas del proyecto para lograr mejor legibilidad y escalabilidad. (Definir convenciones de nomenclatura y organización de archivos Frontend/Backend).
+
+- Sesión de Refuerzo de Diseño de Datos: El equipo de Backend/Arquitectura revisará los fundamentos de normalización y diseño del DER antes de iniciar la implementación del script de la base de datos.
+
+- Definir Tiempos Fijos para Pruebas (QA): Manejar los entregables parciales con antelación para optimizar la validación de la W3C y Lighthouse desde etapas tempranas.
  
