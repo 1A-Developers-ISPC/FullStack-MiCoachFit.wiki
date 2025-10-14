@@ -7,6 +7,10 @@ Fecha | Revisión | Autor | Referencia de Cambio
 -- | -- | -- | --
 18/08/2025 | 1 | Todos los integrantes | Se comienza la construcción del documento
 24/08/2025 | 2 | Todos los integrantes | Se completan secciones pendientes
+27/08/2025 | 3 | Todos los integrantes | Se completan secciones pendientes
+22/09/2025 | 4 | Todos los integrantes | Se completan secciones pendientes
+06/10/2025 | 5 | Todos los integrantes | Se completan secciones pendientes
+13/10/2025 | 6 | Todos los integrantes | Se completan secciones pendientes
 
 # 1. Introducción
 
