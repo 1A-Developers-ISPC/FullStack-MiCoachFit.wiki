@@ -22,4 +22,7 @@ Diagrama de Clases para la aplicación MiCoachFit-v2.
 - [📈 Diagrama de Entidad-Relación ](https://raw.githubusercontent.com/1A-Developers-ISPC/FullStack-MiCoachFit/refs/heads/feature/carlos-balbastro/Backend/img-documentacion/DER-BDD-MiCoachFit.png)  
 Diagrama DER para la aplicación MiCoachFit-v2.
 
+- [📱 Modelos de Caso de Uso ](https://drive.google.com/drive/folders/12_lWS_8FZpg5FWxFvOKnMYzc8_M0WEIq?usp=sharing)  
+Casos de Uso para la aplicación MiCoachFit-v2.
+
 El objetivo de esta sección es que los diagramas sirvan como una referencia viva y actualizada que facilite el diseño, la implementación y el mantenimiento de nuestro App Web.
