@@ -25,6 +25,8 @@ Documentación para mostrar de forma clara y transparente nuestra Implementació
 - [👤Plantilla Historia de Usuarios](https://docs.google.com/spreadsheets/d/1e7KzHCf9zRUjeF_h4o3NanYoz0vSfLhAEFubRWfapSw/edit?usp=sharing)  
 Documentación con Historia de Usuarios del proyecto MiCoachFit-v2.
 
+- [:floppy_disk:Validaciones de HTML y CSS en W3C](https://drive.google.com/drive/folders/1JkZtri_iEfrajpt-HpN8Qt9zZbbS0rmi?usp=sharing)
+
 ---
 
 ## 🚀 ¿Qué encontrarás aquí?
