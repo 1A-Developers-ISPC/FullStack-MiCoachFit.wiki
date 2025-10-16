@@ -11,3 +11,6 @@ Cronograma de actividades, reuniones, decisiones y avances del equipo de trabajo
 Documentación sobre las presentaciones con el PO y la retrospectiva de los Sprints del equipo.
 
 Nuestro objetivo es mantener un proceso claro y transparente que nos permita entregar valor de forma constante a nuestros usuarios.
+
+ - [review: video](https://drive.google.com/file/d/1dvTf-VVvtfYg6FZDa7PYYQhgcVxRBkJr/view)
+Demostración de las funcionalidades alcanzadas.
