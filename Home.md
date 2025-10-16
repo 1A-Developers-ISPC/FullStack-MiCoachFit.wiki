@@ -26,6 +26,7 @@ Documentación para mostrar de forma clara y transparente nuestra Implementació
 Documentación con Historia de Usuarios del proyecto MiCoachFit-v2.
 
 - [:floppy_disk:Validaciones de HTML y CSS en W3C](https://drive.google.com/drive/folders/1JkZtri_iEfrajpt-HpN8Qt9zZbbS0rmi?usp=sharing)
+Imagenes de validaciones y Lighthouse del sitio web en Google Drive.
 
 ---
 
