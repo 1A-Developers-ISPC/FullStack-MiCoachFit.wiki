@@ -12,5 +12,5 @@ Documentación sobre las presentaciones con el PO y la retrospectiva de los Spri
 
 Nuestro objetivo es mantener un proceso claro y transparente que nos permita entregar valor de forma constante a nuestros usuarios.
 
- - [review: video](https://drive.google.com/file/d/1dvTf-VVvtfYg6FZDa7PYYQhgcVxRBkJr/view)
+ - [📹 review: video](https://drive.google.com/file/d/1dvTf-VVvtfYg6FZDa7PYYQhgcVxRBkJr/view)<br>
 Demostración de las funcionalidades alcanzadas.
