@@ -13,7 +13,7 @@ La visión principal es proporcionar a los entrenadores una herramienta intuitiv
 - [📄 Documento IEEE 830](https://github.com/1A-Developers-ISPC/FullStack-MiCoachFit/wiki/Documento-IEE830)  
 Especificación completa de requisitos de desarrollo del proyecto MiCoachFit-v2.
 
-- [🌊 Workflow](https://github.com/1A-Developers-ISPC/FullStack-MiCoachFit/wiki/Branching)  
+- [🌊 Workflow](https://github.com/1A-Developers-ISPC/FullStack-MiCoachFit/wiki/Workflow)  
 Guía de Workflow de MiCoahFit-v2: De la Idea a la Implementación.
 
 - [📈 Modelado y Diseño de la App ](https://github.com/1A-Developers-ISPC/FullStack-MiCoachFit/wiki/Modelado-y-Dise%C3%B1o-de-la-App)  
