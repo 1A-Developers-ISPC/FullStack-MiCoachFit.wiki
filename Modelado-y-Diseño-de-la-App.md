@@ -25,4 +25,10 @@ Diagrama DER para la aplicación MiCoachFit-v2.
 - [📱 Modelos de Caso de Uso ](https://drive.google.com/drive/folders/12_lWS_8FZpg5FWxFvOKnMYzc8_M0WEIq?usp=sharing)  
 Casos de Uso para la aplicación MiCoachFit-v2.
 
+- [📄 Poster del proyecto ](https://drive.google.com/file/d/1ftJNY90sH4RYxjaagrwOvLqSFbHkBkip/view?usp=sharing)  
+Poster para la aplicación MiCoachFit-v2.
+
+- [📄 ABP del proyecto ](https://docs.google.com/document/d/10JeAa4mHdRKACsoGpAzReyJzLhQ8VuuEOOs7eZgkDp4/edit?usp=sharing)  
+Documento ABP para la aplicación MiCoachFit-v2.
+
 El objetivo de esta sección es que los diagramas sirvan como una referencia viva y actualizada que facilite el diseño, la implementación y el mantenimiento de nuestro App Web.
