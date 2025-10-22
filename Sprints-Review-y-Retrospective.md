@@ -22,7 +22,8 @@
 * Implementacion de Wireframe.
 * Se aplicaron los mismos estilos para todas las páginas y se cargó el contenido
 
-## 🔄 Sprint Retrospective
+🔄 Sprint Retrospective
+
 ## 🚀 ¿Qué podemos mejorar?
 * Repartirnos las tareas y mejorar la comunicación para ser más eficiente.
 * Utilización de las herramientas de Github para la organización.
