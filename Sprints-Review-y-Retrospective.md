@@ -13,6 +13,19 @@
 - **Demostración**: Creación de carpetas, esqueleto de la maquetación en HTML/CSS, y los primeros diagramas de documentación (Diagrama de Clases, DER).
 
 ## 🔄 Sprint Retrospective
+- **✅ ¿Qué salió bien?**: Participó todo el equipo, resolvimos conflictos de ramas en Github que permitieron un flujo de trabajo.
+Creación de carpetas, frontend y backend. Instalación de Bootstrap y librerías de python para empezar a desarrollar el proyecto.
+Implementación de Wireframe. 
+Se aplicaron los mismos estilos para todas las páginas y se cargó el contenido.
+
+Retrospective
+
+🚀 ¿Qué podemos mejorar?
+Repartirnos las tareas y mejorar la comunicación para ser más eficiente.
+Utilización de las herramientas de Github para la organización.
+🧠 Acciones para el próximo sprint:
+Distribución de tareas para  modificaciones, correcciones de navegación, validaciones  y Despliegue del proyecto.
+** 
 
 - Para visualizar el documento visita [aquí](https://docs.google.com/document/d/1KVCS9UMe0KI9o6M8wOyuJEKZYVL4CYMs/edit)
 
