@@ -14,7 +14,7 @@
 
 - Para visualizar el documento visita [aquí](https://docs.google.com/document/d/1KVCS9UMe0KI9o6M8wOyuJEKZYVL4CYMs/edit)
 
-✅ **¿Que salió bien?**
+### ✅ **¿Que salió bien?**
 * Participo todo el equipo
 * Resolvimos conflictos de la rama de github que permitieron un flujo de trabajo
 * Creacion de carpetas(Frontend y Backend)
@@ -24,11 +24,11 @@
 
 ## 🔄 Sprint Retrospective
 
-🚀 **¿Qué podemos mejorar?**
+### 🚀 **¿Qué podemos mejorar?**
 * Repartirnos las tareas y mejorar la comunicación para ser más eficiente.
 * Utilización de las herramientas de Github para la organización.
 
- 🧠 **Acciones para el próximo sprint:**
+### 🧠 **Acciones para el próximo sprint:**
 * Distribución de tareas para  modificaciones 
 * Correcciones de navegación 
 * Validaciones  y Despliegue del proyecto.
