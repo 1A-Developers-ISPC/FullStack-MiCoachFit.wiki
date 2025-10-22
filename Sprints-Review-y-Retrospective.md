@@ -12,7 +12,7 @@
 - **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
 - **Demostración**: Creación de carpetas, esqueleto de la maquetación en HTML/CSS, y los primeros diagramas de documentación (Diagrama de Clases, DER).
 
-- Para visualizar el documento visita [aquí](https://docs.google.com/document/d/1KVCS9UMe0KI9o6M8wOyuJEKZYVL4CYMs/edit)
+
 
 ### ✅ **¿Que salió bien?**
 * Participo todo el equipo
@@ -33,7 +33,7 @@
 * Correcciones de navegación 
 * Validaciones  y Despliegue del proyecto.
 
-
+- **Para visualizar el documento visita** [aquí](https://docs.google.com/document/d/1KVCS9UMe0KI9o6M8wOyuJEKZYVL4CYMs/edit)
 
 ## 📆 Fecha: `25/08/2025`
 
